@@ -1,0 +1,14 @@
+## Introduction
+1. Context and problem. Multi-objective optimisation (MOO) is used more and more in real applications. No single method is best for every MOO problem, but most research uses population-based methods called MOEAs (multi-objective evolutionary algorithms). Surveys find a shared weakness: the more objectives there are, the harder it is to explore the whole objective space. Reference-based methods try to fix this by steering the search toward reference points or vectors. These points are either generated automatically and spread evenly, or chosen from user preferences or prior knowledge of the problem.
+
+2. Their proposal: MOFEA. MOFEA (Multi-Objective Factored Evolutionary Algorithm) is a framework that works with any MOEA and aims to explore more of the objective space. It splits the population into subpopulations whose variables overlap. Each subpopulation is optimised by the chosen MOEA, and the resulting non-dominated sets are combined through competition and sharing. It extends the FEA framework of Strasser et al. A side benefit is that the subpopulations can run in parallel, which saves time on large problems.
+
+3. The benchmark: multi-objective 0-1 knapsack (MO-KS). It is a standard test for multi-objective combinatorial optimisation (MOCO) algorithms because you can easily change the number of objectives, constraints and variables. The weakness of the classic version (more knapsacks = more objectives) is that it doesn't match real applications well. So they also use a second version: one knapsack, where an extra objective minimises the difference in resources (e.g. weight) between the items, giving a "balanced" knapsack.
+
+4. Why NSGA-II, and why CCEA as a competitor.
+
+NSGA-II is the underlying optimiser. It works well up to about 3 objectives and gets worse beyond that.
+NSGA-III addresses this with reference directions. But Carvalho & Britto showed that the choice of reference points can help or hurt its results. The authors' instances are also random, so they have no idea where to put reference points.
+They therefore use NSGA-II, which also shows MOFEA's benefit more clearly.
+CCEA (cooperative co-evolution) also splits the population into subpopulations, but they are disjoint (no overlap). It inspired the original FEA and is popular in MOO, so they include a CCEA version built on NSGA-II as a competitor.
+5. Paper outline. Section II covers background (MOO, NSGA-II, CCEA). Then come related work, the MOFEA framework, and the experimental setup (hypotheses, implementation, hyperparameters, metrics). Section VI gives the results, followed by conclusions and future work.

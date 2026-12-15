@@ -1,0 +1,67 @@
+C:\Users\emile\Documents\Coffre principal obsidian\Class Sibiu\Evolutionary computing\Claude\Projects\Step7-f-nsga2\step7.py:49: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+C:\Users\emile\Documents\Coffre principal obsidian\Class Sibiu\Evolutionary computing\Claude\Projects\Step7-f-nsga2\step7.py:130: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+F-100: 13 groups, sizes [40, 100], first [ 0 99], second [ 80 179], last [960 999]; items in 1 group: 760, in 2 groups: 240
+        Compete candidates per iteration: 2480, evaluations per run: 13,186,101
+F-200: 6 groups, sizes [200], first [  0 199], second [160 359], last [800 999]; items in 1 group: 800, in 2 groups: 200
+        Compete candidates per iteration: 2400, evaluations per run: 6,111,001
+debug run: 3.3 s, archive 6 points, global sizes [7, 4, 6]
+no duplicate objective vectors:  True
+archive non-dominated:           True
+decoded archive feasible:        True
+archive never gets worse:        True
+20 / 20 results loaded
+problem     algorithm non-dom Tab.III      HV  Tab.I  spread Tab.II  evaluations      time
+balanced-3  NSGA-II      494     166  0.0965  12.18   1.100  38.03       50,500     0.1 min
+balanced-3  CC-100       666     482  0.0761  12.24   1.143  13.39   10,145,001    15.8 min
+balanced-3  CC-200       540     156  0.1908   9.42   2.019   5.77    5,092,501     6.7 min
+balanced-3  F-100        794     642  0.0599  12.28   0.986  31.34   13,186,101    19.2 min
+balanced-3  F-200        513     698  0.1307  12.22   1.532  33.32    6,111,001     8.1 min
+balanced-5  NSGA-II      497     519  0.0288  12.01   1.554  38.24       50,500     0.1 min
+balanced-5  CC-100       624     521  0.0136  10.87   1.321   8.15   10,145,001    26.0 min
+balanced-5  CC-200       474     476  0.0432  10.40   2.042   8.58    5,092,501    11.2 min
+balanced-5  F-100        705    1334  0.0109  11.92   1.202  24.18   13,186,101    31.8 min
+balanced-5  F-200        775    1383  0.0386  11.97   1.931  30.80    6,111,001    13.2 min
+multi-3     NSGA-II      127      16  0.2347  20.99   0.083  29.55       50,500     0.1 min
+multi-3     CC-100        80      21  0.3124  17.30   0.167   5.89   10,145,001    22.0 min
+multi-3     CC-200       117      28  0.3470  15.99   0.223   4.34    5,092,501     9.9 min
+multi-3     F-100         69       8  0.3084  23.09   0.173  15.34   13,186,101    30.2 min
+multi-3     F-200        136       5  0.3438  22.72   0.215  10.39    6,111,001    12.9 min
+multi-5     NSGA-II      493      38  0.0696  34.16   0.420  32.09       50,500     0.1 min
+multi-5     CC-100       496      61  0.0769  28.76   0.374   7.09   10,145,001    27.8 min
+multi-5     CC-200       487      53  0.0989  28.31   0.510   6.76    5,092,501    14.0 min
+multi-5     F-100        364      14  0.0743  39.63   0.416  16.91   13,186,101    36.4 min
+multi-5     F-200        668       9  0.0942  38.56   0.533  10.76    6,111,001    16.9 min
+
+balanced-3: ours (seed 0)  |  article
+          NSGA-II  CC-100  CC-200   F-100   F-200  | NSGA-II  CC-100  CC-200   F-100   F-200
+NSGA-II       N/A    98.9    19.8    99.4    45.8  |     N/A    83.5    97.2    28.1    10.5
+CC-100        0.0     N/A     0.0    18.6     0.0  |   100.0     N/A   100.0    97.8    98.2
+CC-200       64.2   100.0     N/A   100.0    90.4  |    25.6    24.9     N/A    31.6     5.0
+F-100         0.0    64.1     0.0     N/A     0.0  |    85.5    81.5    96.1     N/A    35.9
+F-200        11.5    98.9     0.0    99.7     N/A  |    95.8    78.3    99.5    87.0     N/A
+
+balanced-5: ours (seed 0)  |  article
+          NSGA-II  CC-100  CC-200   F-100   F-200  | NSGA-II  CC-100  CC-200   F-100   F-200
+NSGA-II       N/A   100.0    80.0    98.6    61.4  |     N/A    99.2    99.5    96.5    76.2
+CC-100        0.0     N/A     0.0    52.5     7.5  |    76.2     N/A    99.0    95.8    96.9
+CC-200        0.0    81.6     N/A    87.8    35.7  |    64.7    96.1     N/A    73.5    90.4
+F-100         0.0    36.7     3.4     N/A     1.9  |    65.1    98.8    94.7     N/A    64.4
+F-200         2.0    95.2    36.7    90.6     N/A  |    56.2   100.0   100.0    73.3     N/A
+
+multi-3: ours (seed 0)  |  article
+          NSGA-II  CC-100  CC-200   F-100   F-200  | NSGA-II  CC-100  CC-200   F-100   F-200
+NSGA-II       N/A     0.0     0.0     0.0     0.0  |     N/A   100.0   100.0     0.0     0.0
+CC-100      100.0     N/A     0.0    75.4     0.0  |     0.0     N/A    59.6     0.0     0.0
+CC-200      100.0   100.0     N/A   100.0    66.9  |     0.0   100.0     N/A     0.0     0.0
+F-100       100.0     0.0     0.0     N/A     0.0  |   100.0   100.0   100.0     N/A   100.0
+F-200       100.0    86.2     0.0   100.0     N/A  |   100.0   100.0   100.0     0.0     N/A
+
+multi-5: ours (seed 0)  |  article
+          NSGA-II  CC-100  CC-200   F-100   F-200  | NSGA-II  CC-100  CC-200   F-100   F-200
+NSGA-II       N/A     0.0     0.0     0.0     0.0  |     N/A   100.0   100.0     0.0     1.9
+CC-100       88.4     N/A     0.8    53.6     0.3  |     9.4     N/A    80.0     0.0     0.0
+CC-200      100.0    86.7     N/A    88.5    23.5  |     0.0    80.0     N/A     0.0     0.0
+F-100        51.9    13.9     0.0     N/A     0.0  |   100.0   100.0   100.0     N/A   100.0
+F-200       100.0    83.7    19.9    86.5     N/A  |   100.0   100.0   100.0     2.5     N/A

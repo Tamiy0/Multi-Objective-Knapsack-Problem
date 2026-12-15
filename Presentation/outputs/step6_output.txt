@@ -1,0 +1,38 @@
+C:\Users\emile\Documents\Coffre principal obsidian\Class Sibiu\Evolutionary computing\Claude\Projects\Step6-cc-nsga2\step6.py:130: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+C:\Users\emile\Documents\Coffre principal obsidian\Class Sibiu\Evolutionary computing\Claude\Projects\Step6-cc-nsga2\step6.py:160: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+debug run: 2.4 s, archive 8 points, global sizes [7, 2, 8]
+no duplicate objective vectors:  True
+archive non-dominated:           True
+decoded archive feasible:        True
+objectives match the genotypes:  True
+archive never gets worse:        True
+one CC-100 iteration: 44.3 s → one 20-iteration run ≈ 14.8 min
+12 / 12 results loaded
+problem     algorithm non-dom Tab.III      HV     ± SE  spread  evaluations      time
+balanced-3  NSGA-II      494     166  0.0965  5.0e-04   1.100       50,500     0.1 min
+balanced-3  CC-100       666     482  0.0761  5.3e-04   1.143   10,145,001    15.8 min
+balanced-3  CC-200       540     156  0.1908  2.0e-03   2.019    5,092,501     6.7 min
+balanced-5  NSGA-II      497     519  0.0288  1.7e-04   1.554       50,500     0.1 min
+balanced-5  CC-100       624     521  0.0136  9.2e-05   1.321   10,145,001    26.0 min
+balanced-5  CC-200       474     476  0.0432  3.8e-04   2.042    5,092,501    11.2 min
+multi-3     NSGA-II      127      16  0.2347  5.8e-05   0.083       50,500     0.1 min
+multi-3     CC-100        80      21  0.3124  2.0e-04   0.167   10,145,001    22.0 min
+multi-3     CC-200       117      28  0.3470  3.0e-04   0.223    5,092,501     9.9 min
+multi-5     NSGA-II      493      38  0.0696  1.2e-04   0.420       50,500     0.1 min
+multi-5     CC-100       496      61  0.0769  1.2e-04   0.374   10,145,001    27.8 min
+multi-5     CC-200       487      53  0.0989  2.0e-04   0.510    5,092,501    14.0 min
+
+CC-100 vs NSGA-II
+balanced-3  CC-100 covers   0.00 % of NSGA-II;   NSGA-II covers  98.95 % of CC-100
+balanced-5  CC-100 covers   0.00 % of NSGA-II;   NSGA-II covers 100.00 % of CC-100
+multi-3     CC-100 covers 100.00 % of NSGA-II;   NSGA-II covers   0.00 % of CC-100
+multi-5     CC-100 covers  88.44 % of NSGA-II;   NSGA-II covers   0.00 % of CC-100
+
+CC-200 vs NSGA-II
+balanced-3  CC-200 covers  64.17 % of NSGA-II;   NSGA-II covers  19.81 % of CC-200
+balanced-5  CC-200 covers   0.00 % of NSGA-II;   NSGA-II covers  79.96 % of CC-200
+multi-3     CC-200 covers 100.00 % of NSGA-II;   NSGA-II covers   0.00 % of CC-200
+multi-5     CC-200 covers 100.00 % of NSGA-II;   NSGA-II covers   0.00 % of CC-200
+dropped fraction per group: [0.    0.    0.    0.    0.    0.    0.    0.    0.    0.013]
